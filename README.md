@@ -4,14 +4,24 @@ A new Flutter project.
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+# Flutter Belanja - Navigasi
 
-A few resources to get you started if this is your first Flutter project:
+# Praktikum 5: Membangun Navigasi di Flutter
+![Screenshot_prak5](assets/images/01.png)
+-  buat project Flutter dan rapikan folder (models, pages, widgets).
+- buat HomePage, ItemPage, dan model Item (name, price).
+-  atur navigasi di main.dart dan tampilkan data pakai ListView.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+#  Tugas Praktikum 2
+ ![Screenshottugasprak2](assets/images/02.png)
+- Buat project Flutter baru dengan nama belanja, definisikan routes di main.dart untuk HomePage dan ItemPage, tampilkan daftar barang menggunakan GridView.builder, kirim data antar halaman dengan Navigator.pushNamed dan terima di ItemPage menggunakan ModalRoute, implementasikan Hero Animation untuk transisi gambar, tambahkan foto produk, stok, dan rating di ItemPage, serta footer dengan Nama dan NIM di bagian bawah aplikasi.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+
+# Go_Router
+
+
+ ![Screenshotgo_router](assets/images/03.png)
+ - menghubungkan Go_router
+ 
+ ![Screenshotimlementasigo_router](assets/images/04.png)
+ - Implementasi go_router
